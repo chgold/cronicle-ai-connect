@@ -1,0 +1,13 @@
+{
+  "name": "cronicle-ai-connect",
+  "version": "1.0.0",
+  "description": "Cronicle AI Connect — task scheduler tools: get schedule, get event, create/update/delete event, run event, job status, active jobs, abort job, job log, event history, master state. Servio Protocol sidecar over the Cronicle REST API.",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "keywords": ["cronicle", "scheduler", "cron", "jobs", "ai", "mcp", "servio"],
+  "author": "Gold Technology",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/chgold/cronicle-ai-connect.git" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+}
